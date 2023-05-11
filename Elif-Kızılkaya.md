@@ -10,6 +10,15 @@
 
  
 ### Third-Party URIs
+
+I utilized the IP geolocation API, which is an API provided by Abstract API. This API allows retrieving location information based on a user's IP address. It provides data such as the city, region, country, country flag, postal code, and time information which I make use of.
+
+To make the API call, I used the following URI: [https://ipgeolocation.abstractapi.com/v1/?api_key=${process.env.LOCATION_TOKEN}&ip_address=${req.query.ip_address}](https://ipgeolocation.abstractapi.com/v1/?api_key=$%7Bprocess.env.LOCATION_TOKEN%7D&ip_address=$%7Breq.query.ip_address%7D).
+
+This URI is used to send a request to the IP geolocation API of Abstract API. The "${process.env.LOCATION_TOKEN}" part represents the API key, which is a local environment variable and should be provided by you. The "${req.query.ip_address}" is the request parameter used to obtain the user's IP address.
+
+If you would like to learn more about the API, you can visit this [link](https://www.abstractapi.com/api/ip-geolocation-api).
+
 ### API Functions
 ### Unit Tests
 ### Sample Calls
