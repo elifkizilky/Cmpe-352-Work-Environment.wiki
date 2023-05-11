@@ -58,8 +58,22 @@ In the first one, the user is not logged in but trying to add a location, this r
 
 The user is logged in and therefore there is email data. Thus, it returns status code 200.
 
-
-
 ### Sample Calls
+
+* Find Location successful call
+<img src="https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/8693e8a3-6ff3-43f2-af24-6dddbc03bfe4" height = "600" width = "450" >!
+
+* Find location bad request
+
+![find location bad](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/ec57903c-9a31-4af2-a9a3-5a267977adf0)
+
+* Add Location successful call
+![add location](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/bbb1bcd5-1c76-41b0-ae6c-05c612aebbcf)
+
+* Add location without authorization (no login)
+
+![add location 401](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/96cb9ee1-2dfc-48e1-a662-cb3df8d40c4f)
+
+
 ### Other Significant Work
 ### Challenges
