@@ -37,23 +37,24 @@ These functions allow for managing location-related data, retrieving location hi
 ### Unit Tests
 I created 5 tests: 2 for `/findLocation`, 2 for `/addLocation`, and 1 for `/history`. Before conducting test, I used the code my team mate Ömer Şafak Bebek provided for user authentication as below:
 
-![t1](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/57d461c7-f324-46b5-aba4-d066da3593ba)
+
+<img src="https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/57d461c7-f324-46b5-aba4-d066da3593ba" height = "200" width = "700" >
 
 * `findLocation:`
 
- ![t2](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/f4d7f127-8679-479a-8bea-d93071577a08)
+<img src="https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/f4d7f127-8679-479a-8bea-d93071577a08" height = "200" width = "400" >
 
 In the first one, I'm giving an IP address that doesn't exist, therefore it returns status code 500 internal server error. In the second one, I do not give an IP address, therefore it returns status code 400 which I defined in my `location.controller.js` file.
 
 *` addLocation: `
 
-![t3](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/eb961229-c3bc-4579-9848-c7435f86eb77)
+<img src="https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/eb961229-c3bc-4579-9848-c7435f86eb77" height = "200" width = "350" >
 
 In the first one, the user is not logged in but trying to add a location, this returns 401 unauthorized error due to lack of access token. In the second one IP address is not provided, thus it returns status code 400 which I defined in my `location.controller.js` file.
 
 * `/history:`
 
-![t4](https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/98664180-afd7-4005-a57e-21aa83311be3)
+<img src="https://github.com/elifkizilky/Cmpe-352-Work-Environment/assets/69367633/98664180-afd7-4005-a57e-21aa83311be3" height = "200" width = "300" >!
 
 The user is logged in and therefore there is email data. Thus, it returns status code 200.
 
